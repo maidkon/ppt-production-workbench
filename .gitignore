@@ -1,0 +1,29 @@
+node_modules/
+dist/
+tmp/
+.cache/
+.slidev/
+playwright-report/
+test-results/
+coverage/
+
+# Keep the asset registry, but leave bulky external/source assets out of Git.
+assets/*
+!assets/manifest.yaml
+
+# Generated presentation outputs and local source material.
+*.pptx
+*.pdf
+*.key
+*.odp
+*.mp4
+*.mov
+*.zip
+*.7z
+*.rar
+
+# Local/runtime noise.
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

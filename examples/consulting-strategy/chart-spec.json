@@ -1,0 +1,25 @@
+{
+  "id": "growth-pressure-index",
+  "title": "增长压力正在向会员复购和跨渠道协同集中",
+  "description": "Consulting sample chart for the digital growth pilot deck.",
+  "width": 1280,
+  "height": 720,
+  "theme": {
+    "background": "#FFFFFF",
+    "ink": "#101828",
+    "accent": "#2F6BFF",
+    "palette": ["#2F6BFF", "#00A676", "#FFB000", "#EF476F"]
+  },
+  "chart": {
+    "type": "bar",
+    "xLabel": "增长抓手",
+    "yLabel": "压力指数",
+    "data": [
+      { "label": "开店扩张", "value": 62 },
+      { "label": "会员复购", "value": 85 },
+      { "label": "到家协同", "value": 78 },
+      { "label": "内容转化", "value": 72 }
+    ]
+  },
+  "tags": ["consulting", "growth", "pressure-index"]
+}

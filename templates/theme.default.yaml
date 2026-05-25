@@ -1,0 +1,13 @@
+id: default-strategy
+name: Default Strategy
+palette:
+  ink: "#101828"
+  accent: "#2F6BFF"
+  success: "#00A676"
+  signal: "#FFB000"
+  paper: "#F8FAFC"
+fonts:
+  title: Microsoft YaHei
+  body: Microsoft YaHei
+  mono: Consolas
+motif: evidence rail and numbered decision chips

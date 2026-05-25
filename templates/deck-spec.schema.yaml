@@ -1,0 +1,35 @@
+meta:
+  id: lowercase-hyphen-id
+  title: Presentation title
+  audience: Who decides or learns
+  goal: Decision or behavior the deck should create
+  durationMinutes: 20
+  language: zh-CN
+  authoringMode: editable-pptx
+  brandKit: default-strategy
+narrative:
+  situation: Stable context the audience accepts
+  complication: Change or friction that makes action necessary
+  question: Decision question
+  answer: Recommended answer
+  thesis: One-sentence argument
+design:
+  palette: ["#101828", "#2F6BFF", "#00A676", "#FFB000", "#F8FAFC"]
+  fonts:
+    title: Microsoft YaHei
+    body: Microsoft YaHei
+    mono: Consolas
+  motif: evidence rail and numbered decision chips
+slides:
+  - id: cover
+    section: 开场
+    type: cover
+    title: Action title
+    takeaway: One core point
+    body: []
+    evidence: [Evidence item]
+    visual:
+      kind: cover-system
+      instruction: Describe the visual job
+    notes: Speaker note
+    sourceRefs: []

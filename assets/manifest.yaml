@@ -1,0 +1,61 @@
+version: 1
+policy:
+  defaultUsage: "Only use assets with clear source and license records."
+  attributionRequired: true
+assets:
+  - id: noto-sans-sc
+    type: font
+    path: assets/fonts/NotoSansSC/
+    source: Google Fonts
+    license: SIL Open Font License 1.1
+    usage: Primary Chinese body font for editable PPTX text.
+    tags: [font, chinese, body, open-source]
+  - id: source-han-sans
+    type: font
+    path: assets/fonts/SourceHanSans/
+    source: Adobe Fonts / GitHub
+    license: SIL Open Font License 1.1
+    usage: Fallback CJK font when Noto Sans SC is unavailable.
+    tags: [font, cjk, fallback, open-source]
+  - id: lucide-icons
+    type: icon
+    path: assets/icons/lucide/
+    source: Lucide
+    license: ISC License
+    usage: Editable SVG-style icon reference for deck systems.
+    tags: [icons, line, ui, open-source]
+  - id: tabler-icons
+    type: icon
+    path: assets/icons/tabler/
+    source: Tabler Icons
+    license: MIT License
+    usage: Alternative icon set for product and data-heavy decks.
+    tags: [icons, outline, product, open-source]
+  - id: unsplash-reference
+    type: photo
+    path: assets/photos/unsplash/
+    source: Unsplash
+    license: Unsplash License
+    usage: Photo references; record photographer and page URL per image before use.
+    tags: [photo, reference, commercial-use]
+  - id: undraw-illustrations
+    type: illustration
+    path: assets/illustrations/undraw/
+    source: unDraw
+    license: unDraw License
+    usage: Simple vector illustration references; prefer recoloring to match brand kit.
+    tags: [illustration, svg, flat, open-use]
+  - id: consulting-ghost-template
+    type: template
+    path: templates/ghost-decks/consulting-strategy.yaml
+    source: Local Codex Workbench
+    license: Project internal
+    usage: Starting structure for strategy and consulting decks.
+    tags: [template, consulting, strategy, outline]
+  - id: chart-growth-pressure-index
+    type: chart
+    path: dist/charts/growth-pressure-index/growth-pressure-index.png
+    source: Local chart spec
+    license: Project internal
+    usage: Consulting sample chart for the digital growth pilot deck.
+    tags: [chart, echarts, consulting, growth, pressure-index]

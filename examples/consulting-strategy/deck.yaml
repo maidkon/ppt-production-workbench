@@ -1,0 +1,194 @@
+meta:
+  id: consulting-strategy
+  title: 区域零售企业数字化增长试点建议
+  audience: 董事长、总经理、营销负责人、门店运营负责人
+  goal: 促成管理层批准 90 天数字化增长办公室试点
+  durationMinutes: 20
+  language: zh-CN
+  authoringMode: editable-pptx
+  brandKit: default-strategy
+narrative:
+  situation: 区域零售企业已经完成门店网络和会员体系的基础建设。
+  complication: 增长压力从开店扩张转向存量效率，现有部门分工难以支撑跨渠道快速试验。
+  question: 公司应如何在控制风险的前提下验证数字化增长能力？
+  answer: 以 90 天增长办公室试点承接会员、内容、门店和数据协同，先验证三类高频场景。
+  thesis: 增长办公室不是新增部门，而是一套把机会发现、试验执行和复盘决策压缩到 90 天内的经营机制。
+design:
+  palette: ["#101828", "#2F6BFF", "#00A676", "#FFB000", "#F8FAFC"]
+  fonts:
+    title: Microsoft YaHei
+    body: Microsoft YaHei
+    mono: Consolas
+  motif: evidence rail and numbered decision chips
+slides:
+  - id: cover
+    section: 开场
+    type: cover
+    title: 90 天试点可以验证数字化增长是否值得规模化
+    takeaway: 本建议聚焦低风险试点，而非一次性组织重构。
+    body: []
+    evidence:
+      - 访谈显示管理层首要关注投入产出和组织复杂度
+    visual:
+      kind: cover-system
+      instruction: Deep strategy cover with decision chips and evidence rail.
+    notes: 先把讨论框定为试点决策，而不是完整转型预算。
+    sourceRefs:
+      - examples/consulting-strategy/brief.md
+  - id: executive-answer
+    section: 结论
+    type: agenda
+    title: 建议先批 90 天增长办公室，以三类场景验证价值
+    takeaway: 管理层今天只需决定是否授权试点、试点范围和复盘口径。
+    body:
+      - 批准一个跨部门增长办公室
+      - 选择会员复购、门店到家、私域内容三类场景
+      - 用 90 天复盘决定是否扩展
+    evidence:
+      - 试点范围控制在现有团队和现有系统内
+      - 三类场景均可在 30 天内启动
+    visual:
+      kind: agenda
+      instruction: Section agenda with decision emphasis.
+    notes: 这一页先给答案，让听众知道后面每页都在支撑这个建议。
+    sourceRefs:
+      - methods/deck-patterns.md
+  - id: why-now
+    section: 为什么现在
+    type: chart
+    title: 增长约束正在从门店数量转向单客价值和复购效率
+    takeaway: 继续只看开店速度，会低估会员经营和跨渠道协同带来的增量。
+    body:
+      - 门店扩张边际收益下降
+      - 会员触达成本持续上升
+      - 到家与到店体验割裂
+    evidence:
+      - 经营访谈：新增门店贡献周期拉长
+      - 会员运营复盘：促销触达后复购不足
+    visual:
+      kind: horizontal-bar
+      instruction: Compare pressure intensity across growth levers.
+      data:
+        - label: 开店扩张
+          value: 62
+        - label: 会员复购
+          value: 85
+        - label: 到家协同
+          value: 78
+        - label: 内容转化
+          value: 72
+    notes: 强调这里的数据是用于表达压力排序的试点假设，正式上线前需要用经营数据校准。
+    sourceRefs:
+      - examples/consulting-strategy/brief.md
+  - id: diagnosis
+    section: 现状诊断
+    type: comparison
+    title: 当前瓶颈不是工具不足，而是机会发现和试验闭环过慢
+    takeaway: 组织协同慢会让任何单点数字工具都难以产生连续收益。
+    body:
+      - 营销活动按月排期
+      - 门店反馈难进入数据复盘
+      - 场景负责人不清晰
+      - 试验结果缺少统一复盘
+    evidence:
+      - 部门访谈：活动、门店、数据团队目标口径不同
+      - 过往项目复盘：上线后缺少持续迭代负责人
+    visual:
+      kind: before-after
+      instruction: Contrast current operating inertia with target loop.
+    notes: 不把问题归因给某个团队，而是指出机制层面的闭环速度。
+    sourceRefs:
+      - methods/outline-method.md
+  - id: options
+    section: 路径选择
+    type: matrix
+    title: 四种路径中，增长办公室最适合低风险验证
+    takeaway: 它比大规模系统改造更快，比单点活动更能沉淀组织能力。
+    body:
+      - 单点营销活动：快但难沉淀
+      - 大系统改造：完整但风险高
+      - 外包代运营：省力但能力外流
+      - 增长办公室：快且可复用
+    evidence:
+      - 管理层偏好：先验证价值再扩大投入
+      - 资源约束：现有团队可抽调核心人员
+    visual:
+      kind: two-by-two
+      instruction: Compare speed and capability retention.
+    notes: 这页的任务是帮助管理层排除过重和过轻的方案。
+    sourceRefs:
+      - methods/deck-patterns.md
+  - id: recommendation
+    section: 推荐方案
+    type: insight
+    title: 增长办公室应围绕三类高频场景建立试验组合
+    takeaway: 试点价值来自组合学习，而不是押注单个爆款活动。
+    body:
+      - 会员复购：找回高价值沉默会员
+      - 门店到家：把线下服务延伸到即时履约
+      - 私域内容：用内容节奏提升触达质量
+    evidence:
+      - 三类场景覆盖获客、转化、复购链路
+      - 每类场景可设置清晰实验指标
+    visual:
+      kind: portfolio-cards
+      instruction: Three designed cards with scenario role and metric.
+    notes: 让听众看到试点不是泛泛数字化，而是三类有经营动作的场景。
+    sourceRefs:
+      - templates/theme.default.yaml
+  - id: roadmap
+    section: 推进节奏
+    type: timeline
+    title: 90 天试点分四阶段推进，月底即可看到第一轮信号
+    takeaway: 试点节奏要短，才能用事实降低对长期投入的争议。
+    body:
+      - 第 1-2 周：锁定人选和指标
+      - 第 3-4 周：上线首轮实验
+      - 第 5-8 周：扩大有效场景
+      - 第 9-12 周：复盘并形成扩展建议
+    evidence:
+      - 每阶段均有可交付物和复盘节点
+      - 90 天周期适合管理层季度决策
+    visual:
+      kind: roadmap
+      instruction: Four-stage timeline with decision gates.
+    notes: 强调第一个月就能看到早期信号，避免听众把它理解成长期咨询项目。
+    sourceRefs:
+      - methods/deck-patterns.md
+  - id: operating-model
+    section: 运行机制
+    type: matrix
+    title: 试点成功取决于授权、指标、节奏和复盘四件事
+    takeaway: 只成立小组不够，必须同步定义决策权和复盘口径。
+    body:
+      - 授权：场景负责人可调度跨部门资源
+      - 指标：统一 GMV、复购、履约和内容指标
+      - 节奏：周会看实验，月会看组合
+      - 复盘：保留有效动作，停止无效动作
+    evidence:
+      - 跨部门项目常见失败点集中在权责和指标口径
+      - 试点机制可复用于后续区域扩展
+    visual:
+      kind: operating-model
+      instruction: Four-quadrant operating model.
+    notes: 这页承接组织担忧，说明增长办公室是轻量机制但不是松散协调会。
+    sourceRefs:
+      - methods/visual-system.md
+  - id: decisions
+    section: 决策事项
+    type: closing
+    title: 今天需要确认三项授权，试点才能在两周内启动
+    takeaway: 决策越具体，试点越容易在 90 天内产出可判断结果。
+    body:
+      - 确认试点负责人和跨部门成员
+      - 确认三类场景和 90 天指标
+      - 确认月度复盘会和扩展决策口径
+    evidence:
+      - 启动条件均可在现有组织内完成
+      - 复盘口径决定是否能快速扩展
+    visual:
+      kind: decision-checklist
+      instruction: Three decision cards for leadership approval.
+    notes: 以明确请求收尾，不再重复前面的分析。
+    sourceRefs:
+      - examples/consulting-strategy/brief.md

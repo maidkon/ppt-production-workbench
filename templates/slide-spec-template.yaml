@@ -1,0 +1,15 @@
+id: insight-01
+section: Section name
+type: insight
+title: 结论型标题
+takeaway: This is the one idea the audience must remember.
+body:
+  - Supporting point or label
+evidence:
+  - Source, metric, example, or observed fact
+visual:
+  kind: matrix
+  instruction: Explain what the visual should prove.
+notes: Presenter cue, transition, and caveat.
+sourceRefs:
+  - assets-or-document-reference
